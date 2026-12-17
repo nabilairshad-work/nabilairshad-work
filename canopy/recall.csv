@@ -1,0 +1,52 @@
+area,model,cover_id,training_cells,test_cells,recall
+Rawah,Majority,1,13172,105717,0.0
+Rawah,Majority,2,17217,146197,1.0
+Rawah,Majority,5,710,3781,0.0
+Rawah,Majority,7,1977,5101,0.0
+Rawah,Elevation,1,13172,105717,0.58438
+Rawah,Elevation,2,17217,146197,0.82104
+Rawah,Elevation,5,710,3781,0.0
+Rawah,Elevation,7,1977,5101,0.17428
+Rawah,Terrain,1,13172,105717,0.63708
+Rawah,Terrain,2,17217,146197,0.75958
+Rawah,Terrain,5,710,3781,0.00132
+Rawah,Terrain,7,1977,5101,0.30974
+Neota,Majority,1,14082,18595,0.0
+Neota,Majority,2,19812,8985,1.0
+Neota,Majority,7,1384,2304,0.0
+Neota,Elevation,1,14082,18595,0.88083
+Neota,Elevation,2,19812,8985,0.07624
+Neota,Elevation,7,1384,2304,0.33767
+Neota,Terrain,1,14082,18595,0.84867
+Neota,Terrain,2,19812,8985,0.17563
+Neota,Terrain,7,1384,2304,0.57335
+Comanche Peak,Majority,1,15059,87528,0.0
+Comanche Peak,Majority,2,19443,125093,1.0
+Comanche Peak,Majority,3,2567,14300,0.0
+Comanche Peak,Majority,5,479,5712,0.0
+Comanche Peak,Majority,6,1212,7626,0.0
+Comanche Peak,Majority,7,907,13105,0.0
+Comanche Peak,Elevation,1,15059,87528,0.69069
+Comanche Peak,Elevation,2,19443,125093,0.72656
+Comanche Peak,Elevation,3,2567,14300,0.17
+Comanche Peak,Elevation,5,479,5712,0.0
+Comanche Peak,Elevation,6,1212,7626,0.05809
+Comanche Peak,Elevation,7,907,13105,0.0728
+Comanche Peak,Terrain,1,15059,87528,0.64922
+Comanche Peak,Terrain,2,19443,125093,0.77348
+Comanche Peak,Terrain,3,2567,14300,0.19385
+Comanche Peak,Terrain,5,479,5712,0.01716
+Comanche Peak,Terrain,6,1212,7626,0.05875
+Comanche Peak,Terrain,7,907,13105,0.08134
+Cache la Poudre,Majority,2,20488,3026,1.0
+Cache la Poudre,Majority,3,1020,21454,0.0
+Cache la Poudre,Majority,4,0,2747,0.0
+Cache la Poudre,Majority,6,563,9741,0.0
+Cache la Poudre,Elevation,2,20488,3026,0.4534
+Cache la Poudre,Elevation,3,1020,21454,0.83737
+Cache la Poudre,Elevation,4,0,2747,0.0
+Cache la Poudre,Elevation,6,563,9741,0.15912
+Cache la Poudre,Terrain,2,20488,3026,0.47753
+Cache la Poudre,Terrain,3,1020,21454,0.44877
+Cache la Poudre,Terrain,4,0,2747,0.0
+Cache la Poudre,Terrain,6,563,9741,0.46381

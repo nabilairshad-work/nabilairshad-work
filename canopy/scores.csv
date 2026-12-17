@@ -1,0 +1,13 @@
+area,model,test_cells,accuracy,mean_recall
+Rawah,Majority,260796,0.56058,0.25
+Rawah,Elevation,260796,0.70055,0.39492
+Rawah,Terrain,260796,0.69013,0.42693
+Neota,Majority,29884,0.30066,0.33333
+Neota,Elevation,29884,0.59704,0.43158
+Neota,Terrain,29884,0.62508,0.53255
+Comanche Peak,Majority,253364,0.49373,0.16667
+Comanche Peak,Elevation,253364,0.61244,0.28636
+Comanche Peak,Terrain,253364,0.62347,0.29563
+Cache la Poudre,Majority,36968,0.08185,0.25
+Cache la Poudre,Elevation,36968,0.565,0.36247
+Cache la Poudre,Terrain,36968,0.42174,0.34753

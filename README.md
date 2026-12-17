@@ -5,6 +5,12 @@ Swedish Institute Scholar · Stockholm, Sweden · [LinkedIn](https://www.linkedi
 
 I grew up in Kashmir and studied environmental science in Pakistan and Sweden. For my undergraduate thesis, I used GIS to study where plants might find suitable habitat in Pakistan. During my MS at Södertörn University, I interviewed H&M employees and compared their accounts with company reports to understand how circular fashion commitments translate into daily decisions.
 
+## Featured environmental AI project
+
+[**Canopy · Forest cover classification in Colorado**](https://github.com/nabilairshad-work/nabilairshad-work/tree/main/canopy)
+
+Can a model recognise forest cover in a region it has never seen? This AI-assisted learning project compares two random forests with a baseline across four wilderness areas. One test region contained all 2,747 cottonwood/willow cells, leaving the model with no examples of that class during training.
+
 ## Live projects
 
 I used Lovable to build these three interactive demos.
