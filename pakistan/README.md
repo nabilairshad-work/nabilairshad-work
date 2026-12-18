@@ -2,11 +2,15 @@
 
 Portfolio study prepared for Nabila Irshad with AI assistance for code, analysis and presentation. Independent exercise, unaffiliated with the reporting agencies.
 
+[Source audit and geographic decisions](SOURCES.md) · [Project history](CHANGELOG.md)
+
 ## Question
 Can the two official summaries be joined by province and reporting date? Which areas rank highest on each count?
 
 ## Reproduce offline
 Unzip the folder and run `python3 run.py` (Windows: `py run.py`). Requires Python 3.9+ with SQLite 3.25+ and no extra packages. The script rebuilds audit.csv and comparison.csv. The PDF is a fixed presentation of these results.
+
+Run `python3 verify_sources.py` after rebuilding the tables to check all eight counts, reporting dates, geographic matches and ranks against the reviewed snapshot.
 
 1. Inspect the two input CSVs. Each contains one observation per reporting area. Values were manually transcribed from the sources below. Verify against the original tables before extending.
 2. Read compare.sql. A crosswalk links KP to Khyber Pakhtunkhwa. Punjab is retained in audit.csv for inspection only because the WHO total includes Islamabad. Missing matches fail the checks. The code assumes one snapshot per source and rejects duplicate area names.
