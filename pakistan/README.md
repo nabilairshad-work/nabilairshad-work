@@ -1,6 +1,6 @@
 # Pakistan in September 2022 | Flood impacts and dengue reporting
 
-Portfolio study prepared for Nabila Irshad with AI assistance for code, analysis and presentation. Independent exercise, unaffiliated with the reporting agencies.
+Portfolio study prepared by Nabila Irshad with AI assistance for code, analysis and presentation. Independent exercise, unaffiliated with the reporting agencies.
 
 [Source audit and geographic decisions](SOURCES.md) · [Project history](CHANGELOG.md)
 
