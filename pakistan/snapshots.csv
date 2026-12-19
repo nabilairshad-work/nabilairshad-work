@@ -1,0 +1,24 @@
+report,cutoff,metric,scope,area,value,previous_value,status
+NDMA086,2022-09-07,affected_people,regions,AJ&K,53700,,first
+NDMA086,2022-09-07,affected_people,regions,Balochistan,9182616,,first
+NDMA086,2022-09-07,affected_people,regions,GB,51500,,first
+NDMA086,2022-09-07,affected_people,regions,KP,4350490,,first
+NDMA086,2022-09-07,affected_people,regions,Punjab,4844253,,first
+NDMA086,2022-09-07,affected_people,regions,Sindh,14563770,,first
+NDMA089,2022-09-10,affected_people,regions,AJ&K,53700,53700,unchanged
+NDMA089,2022-09-10,affected_people,regions,Balochistan,9182616,9182616,unchanged
+NDMA089,2022-09-10,affected_people,regions,GB,51500,51500,unchanged
+NDMA089,2022-09-10,affected_people,regions,KP,4350490,4350490,unchanged
+NDMA089,2022-09-10,affected_people,regions,Punjab,4844253,4844253,unchanged
+NDMA089,2022-09-10,affected_people,regions,Sindh,14563770,14563770,unchanged
+NDMA095,2022-09-16,affected_people,regions,AJ&K,53700,53700,unchanged
+NDMA095,2022-09-16,affected_people,regions,Balochistan,9182616,9182616,unchanged
+NDMA095,2022-09-16,affected_people,regions,GB,51500,51500,unchanged
+NDMA095,2022-09-16,affected_people,regions,KP,4350490,4350490,unchanged
+NDMA095,2022-09-16,affected_people,regions,Punjab,4844253,4844253,unchanged
+NDMA095,2022-09-16,affected_people,regions,Sindh,14563770,14563770,unchanged
+WHO414R,2022-09-22,confirmed_cases,regions,Balochistan,3128,,first
+WHO414R,2022-09-22,confirmed_cases,regions,Khyber Pakhtunkhwa,5506,,first
+WHO414R,2022-09-22,confirmed_cases,regions,Punjab including Islamabad,6255,,first
+WHO414R,2022-09-22,confirmed_cases,regions,Sindh,6888,,first
+WHO414N,2022-09-27,confirmed_cases,national,Pakistan,25932,,first

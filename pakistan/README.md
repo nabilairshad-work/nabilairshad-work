@@ -4,6 +4,12 @@ Portfolio study prepared by Nabila Irshad with AI assistance for code, analysis 
 
 [Source audit and geographic decisions](SOURCES.md) · [Project history](CHANGELOG.md)
 
+## Additional reporting dates
+
+[Browse the 23 records](snapshots.csv) · [Report register](reports.csv) · [Import and validation notes](SNAPSHOTS.md)
+
+NDMA reported the same affected population in all six regions on 7, 10 and 16 September. The dates document repeated reporting. The two WHO cutoffs cover different geographic scopes. The original comparison below remains fixed to 10 and 22 September.
+
 ## Question
 Can the two official summaries be joined by province and reporting date? Which areas rank highest on each count?
 
