@@ -1,0 +1,13 @@
+flood_report,dengue_report,area,who_area,decision,flood_date,dengue_cutoff,who_issue,cutoff_days,issue_days,affected_people,confirmed_cases
+NDMA086,WHO414R,Balochistan,Balochistan,keep,2022-09-07,2022-09-22,2022-10-13,15,36,9182616,3128
+NDMA086,WHO414R,KP,Khyber Pakhtunkhwa,keep,2022-09-07,2022-09-22,2022-10-13,15,36,4350490,5506
+NDMA086,WHO414R,Punjab,Punjab including Islamabad,scope_mismatch,2022-09-07,2022-09-22,2022-10-13,15,36,4844253,6255
+NDMA086,WHO414R,Sindh,Sindh,keep,2022-09-07,2022-09-22,2022-10-13,15,36,14563770,6888
+NDMA089,WHO414R,Balochistan,Balochistan,keep,2022-09-10,2022-09-22,2022-10-13,12,33,9182616,3128
+NDMA089,WHO414R,KP,Khyber Pakhtunkhwa,keep,2022-09-10,2022-09-22,2022-10-13,12,33,4350490,5506
+NDMA089,WHO414R,Punjab,Punjab including Islamabad,scope_mismatch,2022-09-10,2022-09-22,2022-10-13,12,33,4844253,6255
+NDMA089,WHO414R,Sindh,Sindh,keep,2022-09-10,2022-09-22,2022-10-13,12,33,14563770,6888
+NDMA095,WHO414R,Balochistan,Balochistan,keep,2022-09-16,2022-09-22,2022-10-13,6,27,9182616,3128
+NDMA095,WHO414R,KP,Khyber Pakhtunkhwa,keep,2022-09-16,2022-09-22,2022-10-13,6,27,4350490,5506
+NDMA095,WHO414R,Punjab,Punjab including Islamabad,scope_mismatch,2022-09-16,2022-09-22,2022-10-13,6,27,4844253,6255
+NDMA095,WHO414R,Sindh,Sindh,keep,2022-09-16,2022-09-22,2022-10-13,6,27,14563770,6888

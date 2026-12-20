@@ -1,5 +1,9 @@
 # Project history
 
+## 2026-12-20 · Timing and geography
+
+ChatGPT implemented and tested [56 matching scenarios](ALIGNMENT.md) using the existing source register. The outputs distinguish candidate pairs from retained areas, compare issue and cutoff dates and measure the effect of expanding KP. No source values changed.
+
 ## 2026-12-19 · Dated aggregate import
 
 ChatGPT reviewed two additional NDMA reports and the national WHO figure, added 13 dated records, implemented the Python and SQLite import and tested the output. The original comparison is unchanged. See [validation notes](SNAPSHOTS.md).
