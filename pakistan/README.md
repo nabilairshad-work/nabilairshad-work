@@ -4,6 +4,14 @@ Portfolio study prepared by Nabila Irshad with AI assistance for code, analysis 
 
 [Source audit and geographic decisions](SOURCES.md) · [Project history](CHANGELOG.md)
 
+## Offline dashboard
+
+[Download dashboard.html](https://raw.githubusercontent.com/nabilairshad-work/nabilairshad-work/main/pakistan/dashboard.html) and open the saved file in a browser with JavaScript enabled. If the browser displays source code, use Save As and keep the .html extension. The data and controls work offline. Opening agency links requires internet access.
+
+Try 7, 14 and 15 days with the case cutoff and expanded KP name. Watch the candidate pairs rise while the retained count stays fixed. Switch to publication date to see why no match qualifies at 15 days.
+
+Rebuild with `python3 alignment.py` followed by `python3 build_dashboard.py`. The generator embeds candidates.csv, reports.csv and sensitivity.csv. For the optional offline browser check, install Python Playwright and its Chromium browser, then run `python3 check_dashboard.py`. Set CHROMIUM_PATH to use a local Chromium executable instead.
+
 ## Matching sensitivity
 
 [Why a seven-day rule gives two answers](ALIGNMENT.md) · [Results table](sensitivity.csv)

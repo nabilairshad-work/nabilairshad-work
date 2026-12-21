@@ -1,5 +1,9 @@
 # Project history
 
+## 2026-12-21 · Offline report matching dashboard
+
+ChatGPT built the standalone [dashboard](dashboard.html), generator and Playwright check. Offline Chromium tests covered all 56 scenarios, keyboard selection, totals, empty results and horizontal page overflow at 320, 390 and 1024 pixels. Screen reader testing remains outstanding. The underlying data and analysis are unchanged.
+
 ## 2026-12-20 · Timing and geography
 
 ChatGPT implemented and tested [56 matching scenarios](ALIGNMENT.md) using the existing source register. The outputs distinguish candidate pairs from retained areas, compare issue and cutoff dates and measure the effect of expanding KP. No source values changed.
